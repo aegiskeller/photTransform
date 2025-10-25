@@ -1,0 +1,44 @@
+[Setup]
+description= Tycho - Version 12.6.1, Telescope= WombatCentral, Time created (UT) = 2025_10_24_07:28:19
+[Coefficients]
+Tbv= 1.222
+Tb_bv= 0.150
+Tv_bv= -0.032
+Tvr= 1.364
+Tv_vr= -0.110
+Tr_vr= -0.377
+Tvi= 1.024
+Ti_vi= -0.060
+Tv_vi= -0.036
+Tr_vi= -0.111
+Tri= 0.900
+Tr_ri= -0.253
+Ti_ri= -0.141
+[Error]
+Tbv= 0.007
+Tb_bv= 0.007
+Tv_bv= 0.005
+Tvr= 0.006
+Tv_vr= 0.006
+Tr_vr= 0.005
+Tvi= 0.007
+Ti_vi= 0.007
+Tv_vi= 0.005
+Tr_vi= 0.005
+Tri= 0.007
+Tr_ri= 0.005
+Ti_ri= 0.007
+[R Squared Values]
+Tbv= 0.950
+Tb_bv= 0.257
+Tv_bv= 0.009
+Tvr= 0.446
+Tv_vr= 0.021
+Tr_vr= 0.065
+Tvi= 0.978
+Ti_vi= 0.025
+Tv_vi= 0.007
+Tr_vi= 0.018
+Tri= 0.469
+Tr_ri= 0.020
+Ti_ri= 0.029
